@@ -1,0 +1,116 @@
+SECTION A
+
+1,JavaScript is a programming language for the web. It makes websites interactive.
+ It's interpreted, not compiled. It's different from HTML (which builds pages) and CSS (which styles them) because it adds behavior
+ and logic.
+
+2, It was created by Brendan Eich in 1995 for Netscape. He made it to add life to boring web pages.
+
+3, It was named JavaScript because Java was popular at the time—pure marketing. It has nothing to do with Java.
+
+4, It's called "the language of the web" because every browser runs it natively. You can't just replace it with another language 
+in the browser because only JavaScript works there.
+
+5, It became popular because it's easy to start (just need a browser), works everywhere, and has a huge community with tons of tools.
+
+SECTION B
+
+1, "High-level" means it's easy for humans to write. It handles memory for you and hides the complex stuff.
+
+2, High-level (like JavaScript) is easy for people. Low-level (like Assembly) is hard, close to the machine, and used for
+system programming.
+
+3, Interpreted means the browser reads and runs the code line by line, immediately.
+
+4, Not exactly anymore. Modern engines like V8 use JIT compilation—they interpret first, then compile hot code for speed.
+
+5, Dynamically typed means you don't declare variable types. JavaScript figures out the type when the code runs.
+
+SECTION C
+
+A JavaScript engine is the program in your browser that executes JavaScript code.
+
+V8 is Google's engine in Chrome and Node.js. It makes JavaScript fast by compiling it to machine code.
+
+The browser reads your code, parses it, compiles it, and executes it. It also cleans up memory.
+
+Because every browser has a built-in JavaScript engine. Nothing to install.
+
+SECTION D
+
+1, Inside the browser, JavaScript uses the browser's engine and can interact with the webpage through the DOM.
+
+2, Security. If websites could access your files, they could steal or delete them.
+
+3, Node.js is a runtime that lets JavaScript run on servers, outside the browser.
+
+4, Browsers don't give JavaScript system access. Node.js adds that ability so JavaScript can do backend work.
+
+5, Browser: change webpage, use alert(), access browser history. Node.js: read/write files, start a server, access OS.
+
+SECTION E
+
+1,A variable is a container that stores data, like a labeled box.
+
+2,To store and reuse information, like a username or a score in a game.
+
+3, var: old, function-scoped, can cause bugs. let: block-scoped, can be reassigned. const: block-scoped, cannot be reassigned.
+
+4,var is unsafe because it's hoisted and has loose scoping, leading to unexpected bugs.
+
+5, Using const by default prevents accidental reassignment and makes code clearer.
+
+6, const locks the variable name to a value, but if that value is an object, the object's contents can still change.
+
+SECTION F
+
+1, Data types are categories for different kinds of data. JavaScript needs them to know how to handle values.
+
+2, Primitive types: string (text), number, boolean (true/false), undefined, null, symbol, bigint.
+
+3, Primitives store the value directly. Non-primitives (objects, arrays) store a reference to the value.
+
+4, Because variables can change types automatically during execution.
+
+5, It checks what value is currently in the variable.
+
+SECTION G
+
+1, Type conversion is when you manually change a type, like Number("10").
+
+2, Type coercion is when JavaScript changes types for you automatically, like "5" * 2 becoming 10.
+
+3, It can give unexpected results, like "5" + 2 becoming "52" instead of 7.
+
+4, == compares with type coercion. === compares value and type. Use === to avoid surprises.
+
+5, "5" * 2 → 10 (string to number). if("hello") → true (string to boolean).
+
+SECTION H
+
+1, With a <script> tag in the HTML. Either directly inside it or linked with src="file.js".
+
+2, So the HTML loads and displays first, making the page feel faster.
+
+3, If placed in the head, it might try to run before the page loads and fail.
+
+4, The console shows errors, lets you test code, and print debug messages.
+
+SECTION I
+
+1, Simple syntax, runs in the browser, gives instant feedback. No setup needed.
+
+2, It responds to clicks, typing, and scrolls to update the page without reloading.
+
+3, Understanding the "why" helps you debug and write better code. Syntax you can look up.
+
+4, It teaches core concepts like variables, loops, and functions that exist in all languages.
+
+SECTION J
+
+1, Started for simple web tricks. With Node.js (2009), it could run on servers. Now used for mobile apps, desktop apps, and more.
+
+2, It runs everywhere, has a massive community, and keeps evolving with new frameworks and features.
+
+3, Challenges: weird type coercion, async code, browser differences. Knowing basics helps you debug, choose right tools, and avoid common traps.
+
